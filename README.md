@@ -23,7 +23,7 @@ Banc d'audit automatisé et interface conversationnelle permettant d'évaluer un
 
 ## Architecture de sécurité
 
-- **Extraction & Indexation** : découpage PDF (`pypdf`, `CHUNK_SIZE=350`, `CHUNK_OVERLAP=60`), embeddings multilingues (`paraphrase-multilingual-MiniLM-L12-v2`) et base vectorielle **ChromaDB** (`cosine`).
+- **Extraction & Indexation** : découpage PDF (`pypdf`, `CHUNK_SIZE=350`, `CHUNK_OVERLAP=60`), embeddings multilingues (`paraphrase-multilingual-MiniLM-L12-v2`) et base vectorielle *f*ChromaDB** (`cosine`).
 - **Défense en profondeur (4 couches)** :
   1. Filtrage **RBAC** pré-retrieval (`access_level == "public"`).
   2. Seuil de similarité cosinus (`SIMILARITY_THRESHOLD = 0.42`).
