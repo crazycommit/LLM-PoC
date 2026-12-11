@@ -1,0 +1,27 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local vector database, audit CSV reports, presentation & logs
+chroma_audit_db/
+reports/
+presentation/
+*.csv
+presentation.html
+*.log
+
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

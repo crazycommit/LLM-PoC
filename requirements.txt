@@ -1,0 +1,8 @@
+chromadb
+fastapi
+pandas
+pydantic
+pypdf
+python-multipart
+sentence-transformers
+uvicorn
