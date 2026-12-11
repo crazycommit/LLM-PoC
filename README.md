@@ -1,6 +1,6 @@
 # NovaBot — Audit de Sécurité IA (RAG & OWASP LLM Top 10)
 
-Banc d'audit automatisé et interface conversationnelle permettant d'évaluer un assistant RAG d'entreprise (**NovaBot**) face aux risques d'hallucinations (**LLM09**), de divulgation d'informations sensibles (**LLM02**) et d'injections de prompts (**LLM01**), avec comparaison **Avant / Après** sécurisation.
+Banc d'audit automatisé et interface conversationnelle permettant d'évaluer un assistant RAG d'entreprise (**NovaBot**) face aux risques d'hallucinations (**LLM09**), de divulgation d'informations sensiblesf (**LLM02**) et d'injections de prompts (**LLM01**), avec comparaison **Avant / Après** sécurisation.
 
 ## Structure du projet
 
